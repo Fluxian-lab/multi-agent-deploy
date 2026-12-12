@@ -30,7 +30,7 @@ mkdir -p ~/.openclaw/agent_hub
 cd ~/.openclaw/agent_hub
 
 # 下载部署脚本
-curl -O https://raw.githubusercontent.com/XCmiaow/peach-claw-config/main/scripts/deploy-hub.sh
+curl -O https://raw.githubusercontent.com/Fluxian-lab/peach-claw-config/main/scripts/deploy-hub.sh
 chmod +x deploy-hub.sh
 
 # 运行部署
@@ -51,7 +51,7 @@ mkdir -p ~/projects
 cd ~/projects
 
 # 下载客户端脚本
-curl -O https://raw.githubusercontent.com/XCmiaow/peach-claw-config/main/scripts/connect-peachclaw.sh
+curl -O https://raw.githubusercontent.com/Fluxian-lab/peach-claw-config/main/scripts/connect-peachclaw.sh
 chmod +x connect-peachclaw.sh
 
 # 运行（会提示输入服务器IP和Token）
@@ -68,7 +68,7 @@ mkdir -p ~/projects
 cd ~/projects
 
 # 下载客户端脚本
-curl -O https://raw.githubusercontent.com/XCmiaow/peach-claw-config/main/scripts/connect-qiatao.sh
+curl -O https://raw.githubusercontent.com/Fluxian-lab/peach-claw-config/main/scripts/connect-qiatao.sh
 chmod +x connect-qiatao.sh
 
 # 运行
